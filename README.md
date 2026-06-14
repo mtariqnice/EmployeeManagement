@@ -3,13 +3,13 @@ What is it?
 A desktop app to manage employee records with CSV file storage. Built with WPF and MVVM pattern.
 
 Main Features
-✅ Add, view, and delete employee records
+Add, view, and delete employee records
 
-✅ Auto-saves to CSV file (no database needed)
+Auto-saves to CSV file (no database needed)
 
-✅ Shows real-time totals (Managers, Non-Managers, Total)
+Shows real-time totals (Managers, Non-Managers, Total)
 
-✅ CNIC field accepts numbers only
+CNIC field accepts numbers only
 
 How to Use
 1. Add Employee
