@@ -7,22 +7,22 @@ Add, view, and delete employee records
 
 Auto-saves to CSV file (no database needed)
 
-Shows real-time totals (Managers, Non-Managers, Total)
+Shows real time totals (Managers, Non-Managers, Total)
 
 CNIC field accepts numbers only
 
 How to Use
 1. Add Employee
-Fill form (left panel) → Click Save Employee
+Fill form left panel Click Save Employee
 
 2. View All
-Click Display All Records → Shows all employees in grid
+Click Display All Records Shows all employees in grid
 
 3. Delete
-Select a row in grid → Click Delete Selected Record
+Select a row in grid Click Delete Selected Record
 
 4. Check Stats
-Top bar shows live counts: Managers | Non-Managers | Total
+Top bar shows live counts: Managers, Non-Managers, Total
 
 Form Fields
 Field	Type
@@ -31,8 +31,8 @@ CNIC	Numbers only
 Date of Birth	Calendar picker
 Gender, Department	Dropdown
 Is Manager	Checkbox
-Departments (Hardcoded)
-R&D | QA | Production | Accounts | Admin
+Departments Hardcoded like
+R&D, QA, Production, Accounts, Admin
 
 File Location
 Employees.csv created automatically in the application folder
