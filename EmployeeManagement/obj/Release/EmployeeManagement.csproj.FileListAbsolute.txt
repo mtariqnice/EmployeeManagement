@@ -1,0 +1,17 @@
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\bin\Release\EmployeeManagement.exe.config
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\bin\Release\EmployeeManagement.exe
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\bin\Release\EmployeeManagement.pdb
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.csproj.AssemblyReference.cache
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\MainWindow.g.cs
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\App.g.cs
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement_MarkupCompile.cache
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement_MarkupCompile.lref
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\App.baml
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\MainWindow.baml
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.g.resources
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.Properties.Resources.resources
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.csproj.GenerateResource.cache
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.csproj.CoreCompileInputs.cache
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.exe
+C:\Users\mtari\source\repos\EmployeeManagement\EmployeeManagement\obj\Release\EmployeeManagement.pdb

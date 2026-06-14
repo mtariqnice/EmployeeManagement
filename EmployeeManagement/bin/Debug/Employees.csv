@@ -1,0 +1,4 @@
+﻿Name,FatherName,CNIC,Designation,DateOfBirth,Gender,Department,IsManager
+John,Doe,123,a,1996-06-14,Male,Production,False
+a,s,1,a,1996-06-14,Male,Production,True
+fff,fff,ssssss,ffff,1996-06-14,Male,Production,True
